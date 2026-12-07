@@ -1,0 +1,17 @@
+// Add "custom/pomo" to modules-left/center/right, and keep "tray" for the tray icon.
+"custom/pomo": {
+  "exec": "pomo waybar",
+  "return-type": "json",
+  "format": "{icon} {text}",
+  "format-icons": {
+    "focus": "🍅",
+    "short_break": "☕",
+    "long_break": "🌴",
+    "paused": "⏸",
+    "ready": "▶"
+  },
+  "tooltip": true,
+  "on-click": "pomo toggle",
+  "on-click-right": "pomo skip",
+  "on-click-middle": "pomo reset"
+}

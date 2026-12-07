@@ -1,0 +1,19 @@
+/* Classes on #custom-pomo: phase (focus, short_break, long_break) + status (ready, running, paused). */
+#custom-pomo {
+  padding: 0 10px;
+}
+#custom-pomo.focus.running {
+  color: #e5534b;
+}
+#custom-pomo.short_break.running {
+  color: #57ab5a;
+}
+#custom-pomo.long_break.running {
+  color: #539bf5;
+}
+#custom-pomo.paused {
+  color: #8b949e;
+}
+#custom-pomo.ready {
+  opacity: 0.75;
+}
